@@ -1,5 +1,7 @@
 # Playwright showcase
 
+[![e2e](https://github.com/MarcoAmaral/playwright-showcase/actions/workflows/e2e.yml/badge.svg)](https://github.com/MarcoAmaral/playwright-showcase/actions/workflows/e2e.yml)
+
 End-to-end, API and accessibility tests for [Practice Software Testing](https://practicesoftwaretesting.com),
 a public tool shop built for test practice. Written with Playwright and TypeScript.
 
