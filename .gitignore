@@ -1,0 +1,8 @@
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+
+# Local copy of the shop's source, used only to look up selectors.
+# Its licence does not allow public copies.
+reference/
